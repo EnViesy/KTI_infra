@@ -1,5 +1,7 @@
 FROM python:3.14-alpine
 
+RUN apk add --no-cache gcc g++ musl-dev
+
 WORKDIR /flask_app
 
 ENV PYTHONDONTWRITEBYTECODE=1
